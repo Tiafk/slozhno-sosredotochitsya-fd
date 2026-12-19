@@ -2,3 +2,19 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --cover-img-dark: url(../images/cover-image-dark.png);
+  --color-text: #f1b2ce;
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --accent-color-text: #000028;
+  --question-color-text: #ff0070;
+  --accent-color-bg: #ff0070;
+  --title-color: #db00ff;
+  --title-shadow: #ff0070;
+  --decor-color: #ff0070;
+  --fz-text: 18px;
+  --container-padding: 10px;
+  --section-gap: 50px;
+  --delete-element: inline-flex;
+}

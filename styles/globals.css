@@ -40,3 +40,7 @@ a {
   font-size: inherit;
   line-height: inherit;
 }
+
+.section.off_gap {
+  gap: 0;
+}
