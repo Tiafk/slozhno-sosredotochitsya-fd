@@ -20,6 +20,8 @@
   --title-shadow: #ff8dcb;
   --decor-color: #353430;
   --delete-element: none;
+  --theme-background: #fff1f7;
+  --active-button: #35343066;
 }
 
 @media (prefers-color-scheme: light) {
@@ -35,5 +37,7 @@
     --title-shadow: #ff8dcb;
     --decor-color: #353430;
     --delete-element: none;
+    --theme-background: #fff1f7;
+    --active-button: #35343066;
   }
 }

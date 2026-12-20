@@ -17,4 +17,6 @@
   --container-padding: 10px;
   --section-gap: 50px;
   --delete-element: inline-flex;
+  --theme-background: #000028;
+  --active-button: #ff007066;
 }
